@@ -13,7 +13,7 @@ import { Headers, parseCookies, parseCookiesStrict } from "./Headers.js";
 import type { Cookies } from "./Headers.js";
 
 import { pickAuth, type AuthType } from "./curl/auth.js";
-export { AuthType } from "./curl/auth.js";
+export type { AuthType } from "./curl/auth.js";
 
 import { parseurl, type Curl_URL } from "./curl/url.js";
 

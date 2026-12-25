@@ -17,7 +17,7 @@ jobs:
           node-version: 18
           registry-url: https://npm.pkg.github.com/
       - name: Install dependencies and build 🔧
-        run: npm install && npm run compile
+        run: npm ci && npm run compile
       - name: Publish package on Github 📦
         run: npm publish
         env:
